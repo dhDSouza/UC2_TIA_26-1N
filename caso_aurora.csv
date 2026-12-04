@@ -1,0 +1,77 @@
+﻿registro_id,data,hora,pessoa,credencial,local,evento,terminal
+1,2026-11-25,08:25,Felipe Alves,Credencial F06,Arquivo,Entrada autorizada,Terminal 02
+2,2026-11-25,08:32,Ana Ribeiro,Credencial A01,Arquivo,Saída,Terminal 03
+3,2026-11-25,08:46,Felipe Alves,Credencial F06,Laboratório,Saída,Terminal 01
+4,2026-11-25,08:59,Carla Mendes,Credencial C03,Recepção,Acesso negado,Terminal 03
+5,2026-11-25,09:17,Diego Lima,Credencial D04,Sala de servidores,Acesso negado,Terminal 01
+6,2026-11-25,09:34,Carla Mendes,Credencial C03,Sala de servidores,Saída,Terminal 01
+7,2026-11-25,09:35,Ana Ribeiro,Credencial A01,Laboratório,Entrada autorizada,Terminal 01
+8,2026-11-25,09:36,Diego Lima,Credencial D04,Recepção,Acesso negado,
+9,2026-11-25,09:52,Ana Ribeiro,Credencial A01,Laboratório,Acesso negado,Terminal 02
+10,2026-11-25,09:54,Diego Lima,Credencial D04,Arquivo,Saída,Terminal 02
+11,2026-11-25,10:17,Felipe Alves,Credencial F06,Arquivo,Entrada autorizada,Terminal 01
+12,2026-11-25,11:50,Ana Ribeiro,Credencial A01,Recepção,Saída,Terminal 01
+13,2026-11-25,12:31,Elisa Rocha,Credencial E05,Sala de servidores,Entrada autorizada,Terminal 02
+14,2026-11-25,14:28,Ana Ribeiro,Credencial A01,Recepção,Saída,Terminal 03
+15,2026-11-25,14:29,Bruno Costa,Credencial B02,Arquivo,Saída,Terminal 03
+16,2026-11-25,14:53,Felipe Alves,Credencial F06,Recepção,Acesso negado,Terminal 02
+17,2026-11-25,15:49,Ana Ribeiro,Credencial A01,Recepção,Entrada autorizada,Terminal 02
+18,2026-11-25,16:46,Carla Mendes,Credencial C03,Laboratório,Saída,
+19,2026-11-25,17:18,Felipe Alves,Credencial F06,Recepção,Saída,Terminal 02
+20,2026-11-25,17:40,Ana Ribeiro,Credencial A01,Arquivo,Entrada autorizada,
+21,2026-11-25,17:40,Ana Ribeiro,Credencial A01,Recepção,Entrada autorizada,
+22,2026-11-25,17:58,Ana Ribeiro,Credencial A01,Sala de servidores,Acesso negado,Terminal 02
+23,2026-11-25,19:05,Elisa Rocha,Credencial E05,Sala de servidores,Entrada autorizada,
+24,2026-11-25,19:25,Carla Mendes,Credencial C03,Arquivo,Entrada autorizada,Terminal 03
+25,2026-11-25,19:27,Diego Lima,Credencial D04,Arquivo,Saída,Terminal 03
+26,2026-11-26,08:06,Elisa Rocha,Credencial E05,Laboratório,Acesso negado,
+27,2026-11-26,09:39,Ana Ribeiro,Credencial A01,Arquivo,Saída,Terminal 03
+28,2026-11-26,09:51,Felipe Alves,Credencial F06,Laboratório,Entrada autorizada,Terminal 02
+29,2026-11-26,10:13,Ana Ribeiro,Credencial A01,Arquivo,Entrada autorizada,
+30,2026-11-26,10:15,Elisa Rocha,Credencial E05,Arquivo,Entrada autorizada,Terminal 02
+31,2026-11-26,10:23,Elisa Rocha,Credencial E05,Sala de servidores,Entrada autorizada,Terminal 03
+32,2026-11-26,10:39,Carla Mendes,Credencial C03,Laboratório,Saída,Terminal 01
+33,2026-11-26,10:41,Carla Mendes,Credencial C03,Sala de servidores,Acesso negado,Terminal 03
+34,2026-11-26,11:28,Felipe Alves,Credencial F06,Arquivo,Acesso negado,
+35,2026-11-26,14:03,Bruno Costa,Credencial B02,Laboratório,Acesso negado,Terminal 03
+36,2026-11-26,14:10,Elisa Rocha,Credencial E05,Laboratório,Entrada autorizada,
+37,2026-11-26,14:48,Felipe Alves,Credencial F06,Arquivo,Saída,
+38,2026-11-26,15:00,Carla Mendes,Credencial C03,Sala de servidores,Acesso negado,Terminal 01
+39,2026-11-26,15:13,Diego Lima,Credencial D04,Sala de servidores,Entrada autorizada,Terminal 02
+40,2026-11-26,15:25,Ana Ribeiro,Credencial A01,Laboratório,Saída,Terminal 01
+41,2026-11-26,16:17,Bruno Costa,Credencial B02,Sala de servidores,Entrada autorizada,
+42,2026-11-26,17:01,Elisa Rocha,Credencial E05,Arquivo,Acesso negado,Terminal 01
+43,2026-11-26,18:10,Felipe Alves,Credencial F06,Recepção,Saída,
+44,2026-11-26,18:43,Elisa Rocha,Credencial E05,Arquivo,Acesso negado,Terminal 02
+45,2026-11-26,18:54,Felipe Alves,Credencial F06,Laboratório,Entrada autorizada,Terminal 03
+46,2026-11-27,08:40,Elisa Rocha,Credencial E05,Recepção,Saída,Terminal 03
+47,2026-11-27,09:00,Felipe Alves,Credencial F06,Laboratório,Entrada autorizada,Terminal 01
+48,2026-11-27,09:22,Ana Ribeiro,Credencial A01,Laboratório,Entrada autorizada,Terminal 01
+49,2026-11-27,09:44,Bruno Costa,Credencial B02,Recepção,Acesso negado,
+50,2026-11-27,09:57,Felipe Alves,Credencial F06,Arquivo,Acesso negado,Terminal 03
+51,2026-11-27,10:08,Ana Ribeiro,Credencial A01,Laboratório,Acesso negado,
+52,2026-11-27,10:15,Bruno Costa,Credencial B02,Sala de servidores,Entrada autorizada,
+53,2026-11-27,10:39,Felipe Alves,Credencial F06,Arquivo,Saída,Terminal 02
+54,2026-11-27,11:55,Elisa Rocha,Credencial E05,Laboratório,Entrada autorizada,Terminal 01
+55,2026-11-27,12:10,Elisa Rocha,Credencial E05,Laboratório,Saída,
+56,2026-11-27,12:29,Felipe Alves,Credencial F06,Laboratório,Acesso negado,Terminal 01
+57,2026-11-27,15:17,Elisa Rocha,Credencial E05,Recepção,Entrada autorizada,Terminal 01
+58,2026-11-27,15:49,Diego Lima,Credencial D04,Laboratório,Saída,Terminal 02
+59,2026-11-27,15:50,Ana Ribeiro,Credencial A01,Recepção,Saída,Terminal 01
+60,2026-11-27,17:01,Elisa Rocha,Credencial E05,Recepção,Acesso negado,Terminal 03
+61,2026-11-27,17:03,Bruno Costa,Credencial B02,Recepção,Acesso negado,Terminal 03
+62,2026-11-27,17:13,Ana Ribeiro,Credencial A01,Recepção,Entrada autorizada,Terminal 02
+63,2026-11-27,17:34,Bruno Costa,Credencial B02,Arquivo,Acesso negado,
+64,2026-11-27,19:01,Felipe Alves,Credencial F06,Recepção,Entrada autorizada,
+65,2026-11-27,19:03,Felipe Alves,Credencial F06,Recepção,Acesso negado,Terminal 02
+66,2026-11-27,19:44,Carla Mendes,Credencial C03,Laboratório,Acesso negado,Terminal 03
+67,2026-11-28,21:02,Ana Ribeiro,Credencial A01,Sala de servidores,Entrada autorizada,Terminal 01
+68,2026-11-28,21:05,Bruno Costa,Credencial B02,Arquivo,Entrada autorizada,Terminal 02
+69,2026-11-28,21:11,Carla Mendes,Credencial C03,Sala de servidores,Acesso negado,Terminal 03
+70,2026-11-28,21:16,Diego Lima,Credencial D04,Sala de servidores,Entrada autorizada,Terminal 03
+71,2026-11-28,21:18,Elisa Rocha,Credencial E05,Sala de servidores,Entrada autorizada,Terminal 01
+72,2026-11-28,21:19,Felipe Alves,Credencial F06,Laboratório,Entrada autorizada,Terminal 03
+73,2026-11-28,21:21,Diego Lima,Credencial D04,Sala de servidores,Saída,Terminal 03
+74,2026-11-28,21:24,Elisa Rocha,Credencial E05,Sala de servidores,Saída,Terminal 01
+75,2026-11-28,21:29,Felipe Alves,Credencial F06,Sala de servidores,Entrada autorizada,Terminal 03
+76,2026-11-28,21:32,Ana Ribeiro,Credencial A01,Sala de servidores,Saída,Terminal 01
